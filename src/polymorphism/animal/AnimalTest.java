@@ -16,7 +16,6 @@ public class AnimalTest {
             e.move();
         } else {
             System.out.println("지원되지 않는 동물입니다.");
-
         }
 
 
